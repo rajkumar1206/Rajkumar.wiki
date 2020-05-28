@@ -9,9 +9,12 @@ The preview of each prototype diagram is hosted in this **[link, click here](raj
 > I will official update this when i publish mini Quora application in playstore.
 > Rajkumar R
 
+# Previews
 ## The preview of mini quora looks like:
 
 ![preiew img](https://github.com/rajkumar1206/Rajkumar/blob/master/assets/img/preview.png)
+
+# Prototype models
 
 ## The Use case diagram is as follows:
 
