@@ -10,13 +10,13 @@ The preview of each prototype diagram is hosted in this **[link, click here](raj
 > Rajkumar R
 
 # Previews
-## The preview of mini quora looks like:
+## 1. The preview of mini quora looks like:
 
 ![preiew img](https://github.com/rajkumar1206/Rajkumar/blob/master/assets/img/preview.png)
 
 # Prototype models
 
-## The Use case diagram is as follows:
+## 1. The Use case diagram is as follows:
 
 ![Use Case Diagram](https://github.com/rajkumar1206/Rajkumar/blob/master/diagrams/a0dc8a8ee77e0dd42c0a3d532c62c717.svg)
 
@@ -30,13 +30,13 @@ Since the application is standalone application we don't have any secondary acto
 
 These activity will interact with its own system dependencies which may be *include* tags or *exclude* tags which is represented by dotted lines. And some activities will interact with database. 
 
-## The Sequential FlowChart is as follows:
+## 2. The Sequential FlowChart is as follows:
 
 ![Sequential FlowChart](https://github.com/rajkumar1206/Rajkumar/blob/master/diagrams/f7afe474fe67b4894bb1dddeafa6c569.svg)
 
 The interaction of the actors and system is represented in vertical lines with exchange of messages and information by database, the interactive section is the section where any one of the event occurs at a time. The top in the diagram occurs first to so on to the bottom of the interaction. 
 
-## The ER Diagram is as follows:
+## 3. The ER Diagram is as follows:
 
 ![ERD](https://github.com/rajkumar1206/Rajkumar/blob/master/diagrams/1c90fe38f669ba247470b12a1e7c590c.svg)
 
